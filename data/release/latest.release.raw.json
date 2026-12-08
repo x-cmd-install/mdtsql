@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 6615933,
       "digest": "sha256:8689ab312f138e364793045b226da200214a6a3ca10df21fab3fc715511e176e",
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2026-05-22T06:20:46Z",
       "updated_at": "2026-05-22T06:20:46Z",
       "browser_download_url": "https://github.com/noborus/mdtsql/releases/download/v0.2.0/mdtsql_0.2.0_Darwin_arm64.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 6976824,
       "digest": "sha256:8313426e00317dccbaf8640d4d9b44b29b62e6f41813fb110452cd38c4d688ed",
-      "download_count": 105,
+      "download_count": 106,
       "created_at": "2026-05-22T06:20:46Z",
       "updated_at": "2026-05-22T06:20:47Z",
       "browser_download_url": "https://github.com/noborus/mdtsql/releases/download/v0.2.0/mdtsql_0.2.0_Linux_x86_64.tar.gz"
