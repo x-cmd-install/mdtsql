@@ -55,12 +55,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-28 | 0 | 1 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-28 | 0 | 1 | 0 | 0 | 0 | 1 |
-| last180d | 2026-06-30 | 0 | 1 | 0 | 0 | 0 | 1 |
-| 360d | 2026-01-01 | 1 | 9 | 0 | 0 | 0 | 9 |
-| last720d | 2025-01-06 | 1 | 12 | 0 | 0 | 0 | 27 |
+| 30d | 2026-11-28 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-29 | 0 | 1 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-29 | 0 | 1 | 0 | 0 | 0 | 1 |
+| last180d | 2026-07-01 | 0 | 1 | 0 | 0 | 0 | 1 |
+| 360d | 2026-01-02 | 1 | 9 | 0 | 0 | 0 | 9 |
+| last720d | 2025-01-07 | 1 | 12 | 0 | 0 | 0 | 27 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for mdtsql lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:34:14Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:52:50Z._
